@@ -1,0 +1,34 @@
+
+2026-02-27 11:12:33,846 - ERROR - Internal Server Error: /social-auth/complete/github/
+Traceback (most recent call last):
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\django\views\decorators\cache.py", line 80, in _view_wrapper
+    response = view_func(request, *args, **kwargs)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_django\utils.py", line 44, in wrapper
+    return func(request, backend, *args, **kwargs)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_django\views.py", line 33, in complete
+    return do_complete(
+        request.backend,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_core\actions.py", line 71, in do_complete
+    authenticated_user = backend.complete(
+        *args, user=authenticated_user, redirect_name=redirect_name, **kwargs
+    )
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_core\backends\base.py", line 61, in complete
+    return self.auth_complete(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_core\utils.py", line 252, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_core\backends\oauth.py", line 478, in auth_complete
+    state = self.validate_state()
+  File "C:\Users\Sujan\Desktop\03_Groups\H76\myenv\Lib\site-packages\social_core\backends\oauth.py", line 119, in validate_state
+    raise AuthStateMissing(self, "state")
+social_core.exceptions.AuthStateMissing: Session value state missing.
+2026-02-27 11:12:33,852 - ERROR - "GET /social-auth/complete/github/?code=49c32762a25c8929e1fb&state=88xa0et5V6eKTmcbtocZnOHnEWPE7Q6F HTTP/1.1" 500 108782

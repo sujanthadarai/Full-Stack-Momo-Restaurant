@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% load static %}
+{% block css %}
+  <link rel="stylesheet" href="{% static 'css/menu.css' %}">
+{% endblock css %}
+{% block content %}
+
+
+
+    <nav class="top-nav nav_menu">
+        <a href="#food-menu mt-5"><img src="{% static 'images/qr.png' %}" alt=""></a>
+        <a href="#food-menu">
+            <img src="https://i.postimg.cc/fTzFMXKj/arrow-down.png" alt="Cardápio">
+        </a>
+    </nav>
+    <section id="home" class="home"></section>
+    <div class="container" id="food-menu">
+        <h1 class="h1">Cardápio</h1>
+        <section class="content-menu">
+            <aside class="aside-float">
+                <nav class="nav-side">
+                    {% for i in category %}
+                      
+                    
+                    <a href="#{{i.id}}">{{i.title}}<img src="{{i.image.url}}" height="40px" width="50px" alt="Pratos"></a>
+                    {% endfor %}
+
+                </nav>
+            </aside>
+            <section class="content-side">
+                {% for i in category %}
+                
+                <section class="items" id="items">
+                    <article class="plates" id="plates">
+                        <div class="header1" style="background-image: url('{{i.image.url}}'); background-position: center; background-size: cover;">
+                            <h1>{{i.title}}</h1>
+                        </div>
+                        <ul class="menu-items">
+                             {% for momo in i.items.all %}
+                               
+                             
+                            <li class="item">
+                                <span class="food">{{momo.name}}</span>
+                                <span class="price">Rs .{{momo.price}}</span>
+                            </li>
+                            {% endfor %}
+                           
+                        </ul>
+                    </article>
+                </section>
+                {% endfor %}
+                
+            </section>
+        </section>
+    </div>
+
+{% endblock content %}

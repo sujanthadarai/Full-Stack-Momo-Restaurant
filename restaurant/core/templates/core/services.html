@@ -1,0 +1,600 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+
+<!-- Services Hero -->
+<section class="services-hero hero-section">
+   <div class="container">
+      <div class="row align-items-center">
+         <div class="col-lg-6 col-md-12">
+            <div class="hero-content">
+               <span class="hero-subtitle">Our Services</span>
+               <h1 class="hero-title">
+                  Beyond Just<br>
+                  <span class="text-orange">D</span>ining
+               </h1>
+               <p class="hero-description">
+                  Discover our comprehensive range of services designed to provide 
+                  you with exceptional culinary experiences. From intimate dinners 
+                  to large celebrations, we've got you covered.
+               </p>
+               
+               <!-- Service Highlights -->
+               <div class="service-highlights mt-4">
+                  <div class="highlight-item">
+                     <i class="fas fa-check-circle"></i>
+                     <span>Catering for All Occasions</span>
+                  </div>
+                  <div class="highlight-item">
+                     <i class="fas fa-check-circle"></i>
+                     <span>Private Dining & Events</span>
+                  </div>
+                  <div class="highlight-item">
+                     <i class="fas fa-check-circle"></i>
+                     <span>Home Delivery Service</span>
+                  </div>
+                  <div class="highlight-item">
+                     <i class="fas fa-check-circle"></i>
+                     <span>Cooking Workshops</span>
+                  </div>
+               </div>
+               
+               <div class="hero-buttons mt-4">
+                  <a href="#catering" class="btn btn-primary">
+                     <i class="fas fa-utensils me-2"></i>View Catering Menu
+                  </a>
+                  <a href="#booking" class="btn btn-outline">
+                     <i class="fas fa-calendar-check me-2"></i>Book a Service
+                  </a>
+               </div>
+            </div>
+         </div>
+         <div class="col-lg-6 col-md-12">
+            <div class="hero-image">
+               <img src="images/services-hero.jpg" alt="Restaurant Services" class="img-fluid">
+               <div class="floating-badge">
+                  <span>🎉</span>
+                  <small>Special Events</small>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+
+
+<!-- Catering Services -->
+<section id="catering" class="catering-section section-padding">
+   <div class="container">
+      <div class="section-header text-center mb-5">
+         <span class="section-subtitle">Special Services</span>
+         <h2 class="section-title">Catering & <span class="text-orange">E</span>vents</h2>
+         <p class="section-description">Perfect solutions for your special occasions</p>
+      </div>
+      
+      <div class="row align-items-center g-5">
+         <div class="col-lg-6">
+            <div class="catering-image">
+               <img src="images/catering-service.jpg" alt="Catering Service" class="img-fluid rounded">
+               <div class="experience-badge">
+                  <span>10+</span>
+                  <small>Years Experience</small>
+               </div>
+            </div>
+         </div>
+         <div class="col-lg-6">
+            <div class="catering-content">
+               <h3 class="mb-4">Professional Catering Services</h3>
+               <p class="mb-4">From intimate gatherings to large celebrations, our catering team brings authentic Nepalese flavors to your event with professional service and attention to detail.</p>
+               
+               <div class="catering-features">
+                  <div class="feature-item">
+                     <i class="fas fa-birthday-cake"></i>
+                     <div>
+                        <h5>Birthday Parties</h5>
+                        <p>Custom menus for memorable celebrations</p>
+                     </div>
+                  </div>
+                  <div class="feature-item">
+                     <i class="fas fa-handshake"></i>
+                     <div>
+                        <h5>Corporate Events</h5>
+                        <p>Professional catering for business meetings and conferences</p>
+                     </div>
+                  </div>
+                  <div class="feature-item">
+                     <i class="fas fa-heart"></i>
+                     <div>
+                        <h5>Weddings</h5>
+                        <p>Traditional Nepalese wedding feasts</p>
+                     </div>
+                  </div>
+               </div>
+               
+               <div class="catering-packages mt-5">
+                  <h4 class="mb-3">Catering Packages</h4>
+                  <div class="row g-3">
+                     <div class="col-md-4">
+                        <div class="package-card">
+                           <div class="package-header">
+                              <h5>Basic</h5>
+                              <span class="price">रु 500/person</span>
+                           </div>
+                           <ul class="package-features">
+                              <li>3 Main Dishes</li>
+                              <li>2 Side Dishes</li>
+                              <li>Basic Setup</li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-md-4">
+                        <div class="package-card featured">
+                           <div class="package-badge">Popular</div>
+                           <div class="package-header">
+                              <h5>Premium</h5>
+                              <span class="price">रु 800/person</span>
+                           </div>
+                           <ul class="package-features">
+                              <li>5 Main Dishes</li>
+                              <li>3 Side Dishes</li>
+                              <li>Dessert Station</li>
+                              <li>Full Setup</li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-md-4">
+                        <div class="package-card">
+                           <div class="package-header">
+                              <h5>Custom</h5>
+                              <span class="price">Contact Us</span>
+                           </div>
+                           <ul class="package-features">
+                              <li>Tailored Menu</li>
+                              <li>Special Requirements</li>
+                              <li>Full Service</li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+
+
+<!-- Cooking Workshops -->
+<section class="workshops-section section-padding">
+   <div class="container">
+      <div class="section-header text-center mb-5">
+         <span class="section-subtitle">Learn with Us</span>
+         <h2 class="section-title">Cooking <span class="text-orange">W</span>orkshops</h2>
+         <p class="section-description">Master the art of Nepalese cooking with our expert chefs</p>
+      </div>
+      
+      <div class="row g-4">
+         <div class="col-lg-4 col-md-6">
+            <div class="workshop-card">
+               <div class="workshop-image">
+                  <img src="images/momo-workshop.jpg" alt="Momo Making Workshop">
+                  <div class="workshop-level">Beginner</div>
+               </div>
+               <div class="workshop-content">
+                  <h4>Momo Making Masterclass</h4>
+                  <p>Learn to make authentic Nepalese momos from scratch. Includes dough preparation, filling, and folding techniques.</p>
+                  
+                  <div class="workshop-details">
+                     <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span>3 Hours</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Max 12 People</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-rupee-sign"></i>
+                        <span>रु 1,500/person</span>
+                     </div>
+                  </div>
+                  
+                  <div class="workshop-includes">
+                     <h6>Includes:</h6>
+                     <ul>
+                        <li>All ingredients</li>
+                        <li>Recipe booklet</li>
+                        <li>Certificate of completion</li>
+                        <li>Enjoy your creations</li>
+                     </ul>
+                  </div>
+                  
+                  <button class="btn btn-primary w-100 book-workshop" data-workshop="Momo Making Masterclass">
+                     <i class="fas fa-calendar-plus me-2"></i>Book Workshop
+                  </button>
+               </div>
+            </div>
+         </div>
+         
+         <div class="col-lg-4 col-md-6">
+            <div class="workshop-card featured">
+               <div class="workshop-badge">New</div>
+               <div class="workshop-image">
+                  <img src="images/thali-workshop.jpg" alt="Thali Preparation Workshop">
+                  <div class="workshop-level">Intermediate</div>
+               </div>
+               <div class="workshop-content">
+                  <h4>Traditional Thali Workshop</h4>
+                  <p>Learn to prepare a complete Nepalese thali with dal, bhat, tarkari, and accompaniments.</p>
+                  
+                  <div class="workshop-details">
+                     <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span>4 Hours</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Max 8 People</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-rupee-sign"></i>
+                        <span>रु 2,000/person</span>
+                     </div>
+                  </div>
+                  
+                  <div class="workshop-includes">
+                     <h6>Includes:</h6>
+                     <ul>
+                        <li>All ingredients</li>
+                        <li>Spice kit to take home</li>
+                        <li>Expert chef guidance</li>
+                        <li>Full meal included</li>
+                     </ul>
+                  </div>
+                  
+                  <button class="btn btn-primary w-100 book-workshop" data-workshop="Traditional Thali Workshop">
+                     <i class="fas fa-calendar-plus me-2"></i>Book Workshop
+                  </button>
+               </div>
+            </div>
+         </div>
+         
+         <div class="col-lg-4 col-md-6">
+            <div class="workshop-card">
+               <div class="workshop-image">
+                  <img src="images/street-food-workshop.jpg" alt="Street Food Workshop">
+                  <div class="workshop-level">Advanced</div>
+               </div>
+               <div class="workshop-content">
+                  <h4>Nepali Street Food Special</h4>
+                  <p>Master popular Nepalese street foods including chatpate, sel roti, and jeri swari.</p>
+                  
+                  <div class="workshop-details">
+                     <div class="detail-item">
+                        <i class="fas fa-clock"></i>
+                        <span>5 Hours</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-user-friends"></i>
+                        <span>Max 10 People</span>
+                     </div>
+                     <div class="detail-item">
+                        <i class="fas fa-rupee-sign"></i>
+                        <span>रु 2,500/person</span>
+                     </div>
+                  </div>
+                  
+                  <div class="workshop-includes">
+                     <h6>Includes:</h6>
+                     <ul>
+                        <li>Specialty ingredients</li>
+                        <li>Recipe videos</li>
+                        <li>Street food kit</li>
+                        <li>All food prepared</li>
+                     </ul>
+                  </div>
+                  
+                  <button class="btn btn-primary w-100 book-workshop" data-workshop="Nepali Street Food Special">
+                     <i class="fas fa-calendar-plus me-2"></i>Book Workshop
+                  </button>
+               </div>
+            </div>
+         </div>
+      </div>
+      
+      <!-- Custom Workshop -->
+      <div class="custom-workshop mt-5">
+         <div class="row align-items-center">
+            <div class="col-lg-8">
+               <div class="custom-workshop-content">
+                  <h3>Custom Workshop for Groups</h3>
+                  <p>Organize a private cooking workshop for your team, friends, or family. Choose your preferred dishes and schedule.</p>
+                  <div class="group-benefits">
+                     <span><i class="fas fa-check"></i> Minimum 6 people</span>
+                     <span><i class="fas fa-check"></i> Flexible timing</span>
+                     <span><i class="fas fa-check"></i> Customized menu</span>
+                     <span><i class="fas fa-check"></i> Group discounts</span>
+                  </div>
+               </div>
+            </div>
+            <div class="col-lg-4">
+               <a href="#inquiry" class="btn btn-primary btn-lg w-100">
+                  <i class="fas fa-users me-2"></i>Inquire About Group Workshop
+               </a>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+<!-- Service Booking -->
+<section id="booking" class="service-booking section-padding bg-light">
+   <div class="container">
+      <div class="section-header text-center mb-5">
+         <span class="section-subtitle">Book Now</span>
+         <h2 class="section-title">Service <span class="text-orange">B</span>ooking</h2>
+         <p class="section-description">Select and book your preferred service</p>
+      </div>
+      
+      <div class="row justify-content-center">
+         <div class="col-lg-10">
+            <div class="booking-tabs">
+               <ul class="nav nav-pills mb-4 justify-content-center" id="serviceTab" role="tablist">
+                  <li class="nav-item" role="presentation">
+                     <button class="nav-link active" id="catering-tab" data-bs-toggle="pill" data-bs-target="#catering-tab-pane">
+                        <i class="fas fa-utensils me-2"></i>Catering
+                     </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                     <button class="nav-link" id="private-tab" data-bs-toggle="pill" data-bs-target="#private-tab-pane">
+                        <i class="fas fa-user-friends me-2"></i>Private Dining
+                     </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                     <button class="nav-link" id="workshop-tab" data-bs-toggle="pill" data-bs-target="#workshop-tab-pane">
+                        <i class="fas fa-mortar-pestle me-2"></i>Workshops
+                     </button>
+                  </li>
+               </ul>
+               
+               <div class="tab-content" id="serviceTabContent">
+                  <!-- Catering Tab -->
+                  <div class="tab-pane fade show active" id="catering-tab-pane">
+                     <div class="booking-form">
+                        <form id="cateringForm">
+                           <div class="row g-3">
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Event Type *</label>
+                                    <select class="form-select" required>
+                                       <option value="">Select Event Type</option>
+                                       <option>Wedding</option>
+                                       <option>Birthday Party</option>
+                                       <option>Corporate Event</option>
+                                       <option>Family Gathering</option>
+                                       <option>Other Celebration</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Number of Guests *</label>
+                                    <select class="form-select" required>
+                                       <option value="">Select Guests</option>
+                                       <option>20-50 People</option>
+                                       <option>51-100 People</option>
+                                       <option>101-200 People</option>
+                                       <option>201-500 People</option>
+                                       <option>500+ People</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Event Date *</label>
+                                    <input type="date" class="form-control" id="cateringDate" required>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Preferred Package</label>
+                                    <select class="form-select">
+                                       <option value="">Select Package</option>
+                                       <option>Basic (रु 500/person)</option>
+                                       <option>Premium (रु 800/person)</option>
+                                       <option>Custom (Contact for Quote)</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <div class="form-group">
+                                    <label class="form-label">Additional Requirements</label>
+                                    <textarea class="form-control" rows="3" placeholder="Any special dietary requirements, themes, or other requests..."></textarea>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-paper-plane me-2"></i>Request Catering Quote
+                                 </button>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+                  
+                  <!-- Private Dining Tab -->
+                  <div class="tab-pane fade" id="private-tab-pane">
+                     <div class="booking-form">
+                        <form id="privateDiningForm">
+                           <div class="row g-3">
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Date *</label>
+                                    <input type="date" class="form-control" id="privateDate" required>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Time Slot *</label>
+                                    <select class="form-select" required>
+                                       <option value="">Select Time</option>
+                                       <option>12:00 PM - 4:00 PM</option>
+                                       <option>5:00 PM - 9:00 PM</option>
+                                       <option>6:00 PM - 10:00 PM</option>
+                                       <option>7:00 PM - 11:00 PM</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Number of Guests *</label>
+                                    <input type="number" class="form-control" min="10" max="25" placeholder="10-25 guests" required>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Occasion</label>
+                                    <select class="form-select">
+                                       <option value="">Select Occasion</option>
+                                       <option>Business Meeting</option>
+                                       <option>Family Celebration</option>
+                                       <option>Birthday Party</option>
+                                       <option>Anniversary</option>
+                                       <option>Other</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <div class="form-group">
+                                    <label class="form-label">Special Requests</label>
+                                    <textarea class="form-control" rows="3" placeholder="Decorations, special menu items, or other requirements..."></textarea>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-calendar-check me-2"></i>Book Private Dining
+                                 </button>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+                  
+                  <!-- Workshop Tab -->
+                  <div class="tab-pane fade" id="workshop-tab-pane">
+                     <div class="booking-form">
+                        <form id="workshopForm">
+                           <div class="row g-3">
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Workshop Type *</label>
+                                    <select class="form-select" required>
+                                       <option value="">Select Workshop</option>
+                                       <option>Momo Making Masterclass</option>
+                                       <option>Traditional Thali Workshop</option>
+                                       <option>Nepali Street Food Special</option>
+                                       <option>Custom Group Workshop</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Preferred Date *</label>
+                                    <input type="date" class="form-control" id="workshopDate" required>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Number of Participants *</label>
+                                    <input type="number" class="form-control" min="1" max="12" placeholder="1-12 participants" required>
+                                 </div>
+                              </div>
+                              <div class="col-md-6">
+                                 <div class="form-group">
+                                    <label class="form-label">Time Preference</label>
+                                    <select class="form-select">
+                                       <option value="">Select Time</option>
+                                       <option>10:00 AM - 1:00 PM</option>
+                                       <option>2:00 PM - 5:00 PM</option>
+                                       <option>6:00 PM - 9:00 PM</option>
+                                    </select>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <div class="form-group">
+                                    <label class="form-label">Participant Details</label>
+                                    <textarea class="form-control" rows="3" placeholder="Names of participants, any dietary restrictions, or special requirements..."></textarea>
+                                 </div>
+                              </div>
+                              <div class="col-12">
+                                 <button type="submit" class="btn btn-primary btn-lg w-100">
+                                    <i class="fas fa-mortar-pestle me-2"></i>Book Workshop
+                                 </button>
+                              </div>
+                           </div>
+                        </form>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+
+
+<!-- Service FAQ -->
+<section class="service-faq section-padding">
+   <div class="container">
+      <div class="section-header text-center mb-5">
+         <span class="section-subtitle">Common Questions</span>
+         <h2 class="section-title">Service <span class="text-orange">F</span>AQ</h2>
+      </div>
+      
+      <div class="row">
+         <div class="col-lg-6">
+            <div class="faq-item">
+               <h4>What is the minimum notice required for catering?</h4>
+               <p>We require at least 48 hours notice for small events (under 50 people) and 7 days for larger events. However, we can sometimes accommodate last-minute requests depending on availability.</p>
+            </div>
+            <div class="faq-item">
+               <h4>Do you provide serving staff for catering events?</h4>
+               <p>Yes, our premium and custom packages include professional serving staff. The basic package includes setup but not serving staff. Additional staff can be hired separately.</p>
+            </div>
+            <div class="faq-item">
+               <h4>Can you accommodate dietary restrictions?</h4>
+               <p>Absolutely! We can customize menus for vegetarian, vegan, gluten-free, and other dietary requirements. Please inform us of any restrictions when booking.</p>
+            </div>
+         </div>
+         <div class="col-lg-6">
+            <div class="faq-item">
+               <h4>What is included in the private dining package?</h4>
+               <p>Our private dining includes exclusive use of the space, dedicated server, customizable menu, basic decorations, and all amenities listed on the private dining section.</p>
+            </div>
+            <div class="faq-item">
+               <h4>Are cooking workshops suitable for beginners?</h4>
+               <p>Yes! We offer workshops for all skill levels. Our momo making class is perfect for beginners, while our street food workshop is better for those with some cooking experience.</p>
+            </div>
+            <div class="faq-item">
+               <h4>Do you offer corporate discounts?</h4>
+               <p>Yes, we offer special rates for corporate events and team-building workshops. Contact our corporate team for customized packages and pricing.</p>
+            </div>
+         </div>
+      </div>
+      
+      <div class="text-center mt-5">
+         <a href="contact" class="btn btn-primary">
+            <i class="fas fa-question-circle me-2"></i>More Questions? Contact Us
+         </a>
+      </div>
+   </div>
+</section>
+
+<!-- CSS for Services Page -->
+
+
+  
+{% endblock content %}

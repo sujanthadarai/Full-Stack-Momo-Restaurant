@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+
+    <!-- bootstrap cdn link -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+<!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+            <!-- JavaScript alertify -->
+    <script src="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/alertify.min.js"></script>
+
+    <!-- CSS alertify -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/alertify.min.css" />
+
+        <!-- custom css link -->
+         <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+          <style>
+        .cross {
+            position: absolute;
+            right: 8px;
+            top: 0;
+        }
+
+        .cross:hover {
+            cursor: pointer;
+            color: orangered;
+            scale: 1.2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-6">
+                <h2>Welcome to Momo Restaurant</h2>
+                <img src="{% static 'images/auth.png' %}" class="img-fluid" alt="">
+            </div>
+            <div class="col-6">
+                <div class="main">
+                    <div class="form-container">
+                        <a href="{% url 'index' %}"><h2 class="cross"><i class="fa-solid fa-xmark"></i></h2></a>
+
+                        <p class="title">Email Verification</p>
+                        <form method="post" action="{% url 'email_verify' %}" class="form">
+                            {% csrf_token %}
+                           
+                            <div class="input-group">
+                                <label for="username">Token</label>
+                                <input type="number" name="token" id="username" placeholder="">
+                            </div>
+                           
+                            <button class="sign">Verify Email</button>
+                        </form>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    {% if messages %}
+    {% for message in messages %}
+       {% if message.tags == 'success' %}
+       <script>
+         alertify.set('notifier','position', 'top-right');
+        alertify.success('{{message}}');
+       </script>
+       {% else %}
+       <script>
+         alertify.set('notifier','position', 'top-right');
+        alertify.error('{{message}}');
+       </script>
+         
+       {% endif %}
+    {% endfor %}
+
+    {% endif %}
+
+</body>
+
+</html>

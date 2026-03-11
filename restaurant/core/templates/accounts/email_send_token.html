@@ -1,0 +1,7 @@
+<h1>Password Reset request</h1>
+<p>Click here to change password</p>
+
+<a href="{{protocol}}://{{domain}}{% url 'password_reset_confirm' uidb64=uid token=token %}"
+    style="background-color: orange; padding: 10px 20px;">Password Reset</a>
+
+<p>Will be expire at 1 day later</p>
